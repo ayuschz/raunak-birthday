@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raunak Birthday Card</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #a8d5ba;
+      font-family: Arial, sans-serif;
+    }
+    .card {
+      width: 350px;
+      height: 450px;
+      perspective: 1000px;
+    }
+    .inner-card {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      text-align: center;
+      transition: transform 1s;
+      transform-style: preserve-3d;
+      cursor: pointer;
+    }
+    .card:hover .inner-card {
+      transform: rotateY(180deg);
+    }
+    .front, .back {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      backface-visibility: hidden;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+    .front {
+      background: linear-gradient(135deg, #9edbb4, #7cc89d);
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+    .back {
+      background: linear-gradient(135deg, #7bbf99, #5ca17a);
+      color: #fff;
+      transform: rotateY(180deg);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+    .back h2 {
+      margin: 10px 0;
+      font-size: 1.5rem;
+    }
+    .back p {
+      font-size: 1rem;
+      line-height: 1.5;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="inner-card">
+      <!-- Front Side -->
+      <div class="front">
+        🎉 Bhai ka Birthday 🎉
+      </div>
+
+      <!-- Back Side -->
+      <div class="back">
+        <h2>Raunak Bharadwaj = Limited Edition</h2>
+        <p>Birthday pe bhi normal wishes allow nahi,<br>
+        sirf dank vibes accepted 🚬<br><br>
+        Happy Birthday Raunak…<br>
+        tera birthday bhi full-time flex hai,<br>
+        aur Insta story pe doston ka free marketing campaign 💸</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
